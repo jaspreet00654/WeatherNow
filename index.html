@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="WeatherNow - Check current weather and a 7-day weather forecast for your city.">
+
+    <title>WeatherNow | City Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="#" aria-label="WeatherNow home">WeatherNow</a>
+            <p class="header-tagline">Your Daily Weather Companion</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="welcome-section">
+            <h1>Weather Dashboard</h1>
+            <p>Check the current conditions and seven-day forecast for your city.</p>
+        </section>
+
+        <section class="search-section">
+            <form class="search-form">
+                <label for="city-search">Enter your city name</label>
+                <div class="search-controls">
+                    <input
+                        type="text"
+                        id="city-search"
+                        name="city"
+                        placeholder="Search your city..."
+                        aria-label="Enter your city name"
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+            <p class="search-message" id="search-message" aria-live="polite"></p>
+        </section>
+
+        <section class="current-weather-section" aria-labelledby="current-weather-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TODAY'S OVERVIEW</p>
+                    <h2 id="current-weather-heading">Current Weather</h2>
+                </div>
+                <span class="sample-badge">Sample data</span>
+            </div>
+
+            <article
+                class="weather-card"
+                aria-label="Current sample weather for Ludhiana"
+                aria-live="polite"
+                aria-atomic="true"
+            >
+                <div class="weather-main">
+                    <div class="weather-info">
+                        <h3 class="city-name">Ludhiana</h3>
+                        <p class="weather-condition">Partly Cloudy</p>
+                        <p class="temperature">28<span>°C</span></p>
+                    </div>
+                    <div class="weather-icon" role="img" aria-label="Partly cloudy">🌤️</div>
+                </div>
+                <div class="weather-details">
+                    <div class="weather-detail">
+                        <span class="detail-icon" aria-hidden="true">💨</span>
+                        <div>
+                            <span class="detail-label">Wind speed</span>
+                            <p class="detail-value">12 km/h</p>
+                        </div>
+                    </div>
+                    <div class="weather-detail">
+                        <span class="detail-icon" aria-hidden="true">💧</span>
+                        <div>
+                            <span class="detail-label">Humidity</span>
+                            <p class="detail-value">65%</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="forecast-section" aria-labelledby="forecast-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE WEEK AHEAD</p>
+                    <h2 id="forecast-heading">7-Day Forecast</h2>
+                </div>
+                <p class="forecast-note">High / Low</p>
+            </div>
+            <div class="forecast-list">
+                <article class="forecast-card">
+                    <h3>Monday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+                    <p class="forecast-condition">Sunny</p>
+                    <p class="forecast-temperatures"><strong>30°C</strong><span>20°C</span></p>
+                </article>
+                <article class="forecast-card">
+                    <h3>Tuesday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Partly cloudy">🌤️</span>
+                    <p class="forecast-condition">Partly cloudy</p>
+                    <p class="forecast-temperatures"><strong>28°C</strong><span>19°C</span></p>
+                </article>
+                <article class="forecast-card">
+                    <h3>Wednesday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Rainy">🌧️</span>
+                    <p class="forecast-condition">Rainy</p>
+                    <p class="forecast-temperatures"><strong>25°C</strong><span>18°C</span></p>
+                </article>
+                <article class="forecast-card">
+                    <h3>Thursday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Cloudy">☁️</span>
+                    <p class="forecast-condition">Cloudy</p>
+                    <p class="forecast-temperatures"><strong>26°C</strong><span>19°C</span></p>
+                </article>
+                <article class="forecast-card">
+                    <h3>Friday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+                    <p class="forecast-condition">Sunny</p>
+                    <p class="forecast-temperatures"><strong>31°C</strong><span>21°C</span></p>
+                </article>
+                <article class="forecast-card">
+                    <h3>Saturday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Partly cloudy">🌤️</span>
+                    <p class="forecast-condition">Partly cloudy</p>
+                    <p class="forecast-temperatures"><strong>29°C</strong><span>20°C</span></p>
+                </article>
+                <article class="forecast-card">
+                    <h3>Sunday</h3>
+                    <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+                    <p class="forecast-condition">Sunny</p>
+                    <p class="forecast-temperatures"><strong>32°C</strong><span>22°C</span></p>
+                </article>
+            </div>
+            <p class="data-disclaimer">Weather details shown are illustrative sample data and are not live.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>WeatherNow <span aria-hidden="true">·</span> A SkillMe Week 1 project</p>
+            <p>Built as a static demonstration. Live weather is not connected.</p>
+        </div>
+    </footer>
+</body>
+</html>
