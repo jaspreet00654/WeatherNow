@@ -48,9 +48,18 @@ The project has no package installation or build step.
 
 ## Screenshots
 
-Replace this placeholder with a genuine screenshot after capturing the running project:
+### Desktop View
 
-`[WeatherNow dashboard screenshot]`
+![WeatherNow Desktop Dashboard](screenshots/desktop-dashboard.png)
+
+![WeatherNow Desktop Forecast](screenshots/desktop-forecast.png)
+
+### Mobile View
+
+![WeatherNow Mobile Dashboard](screenshots/mobile-dashboard.jpeg)
+
+![WeatherNow Mobile Forecast](screenshots/mobile-forecast.jpeg)
+
 
 ## What I learned
 
