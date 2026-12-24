@@ -107,6 +107,21 @@ No package installation or build step is required.
 
 ![WeatherNow Mobile Forecast](screenshots/mobile-forecast.jpeg)
 
+
+### Week 2 Screenshots
+
+**Desktop — Fahrenheit Conversion**
+
+![Week 2 Desktop Fahrenheit](screenshots/week2-desktop-fahrenheit.png)
+
+**City Search — Mohali**
+
+![Week 2 City Search](screenshots/week2-city-search.jpeg)
+
+**Mobile Dashboard**
+
+![Week 2 Mobile Dashboard](screenshots/week%202-mobile.png)
+
 ## What I Learned
 
 - Working with JavaScript objects and arrays.
