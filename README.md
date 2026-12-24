@@ -1,33 +1,73 @@
 # WeatherNow – City Weather Dashboard
 
-WeatherNow is a responsive city weather dashboard built with HTML, CSS, and vanilla JavaScript for the SkillMe Full Stack Engineer internship. It presents clearly labelled sample weather for Ludhiana and a seven-day forecast; the values are static and are not live.
+WeatherNow is a responsive city weather dashboard built with HTML5, CSS3, and vanilla JavaScript for the SkillMe Full Stack Engineer Internship.
 
-## Project objectives
+The dashboard displays illustrative sample weather data, dynamically renders a seven-day forecast, supports Celsius/Fahrenheit temperature conversion, and provides interactive city-name search feedback. Weather values are static and are not connected to a live weather API.
+
+## Project Objectives
 
 - Build a polished dashboard using semantic HTML5 and modern CSS3.
-- Present current conditions and a seven-day forecast with clear visual hierarchy.
-- Practise responsive layouts, accessibility, and reusable CSS.
-- Establish a lightweight JavaScript foundation for future iterations without introducing an API.
+- Dynamically render weather information using JavaScript.
+- Organize weather data using JavaScript objects and arrays.
+- Create reusable rendering and helper functions.
+- Implement Celsius/Fahrenheit temperature conversion.
+- Practise responsive layouts, accessibility, and DOM manipulation.
 
-## Technologies used
+## Technologies Used
 
 - HTML5
-- CSS3 (custom properties, Flexbox, and responsive media queries)
-- Vanilla JavaScript
+- CSS3 (custom properties, Flexbox, media queries)
+- Vanilla JavaScript (ES6+)
 
 No frameworks, third-party UI libraries, or weather APIs are used.
 
 ## Features
 
-- Responsive header, welcome section, and city search form.
-- Accessible required city input with a visible label and keyboard focus states.
-- Sample current weather for Ludhiana: 28°C, Partly Cloudy, 12 km/h wind, and 65% humidity.
-- Seven forecast cards for Monday through Sunday.
-- Horizontally scrollable forecast cards on tablet and mobile widths.
-- Clear notices that sample data is illustrative and not live.
-- Search input trimming and friendly future-search feedback; no weather lookup is performed.
+### Current Weather
+- Displays sample current weather for Ludhiana.
+- Shows temperature, weather condition, wind speed, and humidity.
+- Dynamically updates the displayed city name when a user searches.
 
-## Project folder structure
+### Seven-Day Forecast
+- Stores forecast information in a JavaScript array.
+- Generates all seven forecast cards dynamically using JavaScript.
+- Displays weekday, weather condition, weather emoji, and maximum/minimum temperatures.
+- Uses a reusable forecast-card CSS class.
+
+### Temperature Conversion
+- Switches between Celsius (°C) and Fahrenheit (°F).
+- Converts current temperature and all forecast temperatures.
+- Uses a reusable Fahrenheit conversion helper function.
+- Keeps original sample temperatures stored in Celsius.
+
+### City Search
+- Accepts a city name through the search form.
+- Trims unnecessary spaces from user input.
+- Displays a validation message when the search field is empty.
+- Updates the displayed city name and provides sample-data feedback.
+- Does not fetch actual weather information.
+
+### Responsive Design
+- Responsive layout for desktop, tablet, and mobile screens.
+- Uses Flexbox for layout.
+- Supports horizontal forecast-card scrolling on smaller screens.
+- Includes visible keyboard focus states and accessible labels.
+
+## JavaScript Structure
+
+The project uses the following main functions:
+
+| Function | Purpose |
+|---|---|
+| `renderCurrent(data)` | Renders current weather information |
+| `renderForecast(days)` | Dynamically creates seven forecast cards |
+| `getWeatherEmoji(condition)` | Returns an emoji based on weather condition |
+| `toFahrenheit(celsius)` | Converts Celsius to Fahrenheit |
+| `formatTemperature(celsius)` | Formats temperature according to selected unit |
+
+Weather information is maintained in the `sampleWeather` JavaScript object, which contains a `current` object and a `daily` array.
+
+## Project Folder Structure
 
 ```text
 WeatherNow/
@@ -35,16 +75,22 @@ WeatherNow/
 ├── style.css
 ├── script.js
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── screenshots/
+    ├── desktop-dashboard.png
+    ├── desktop-forecast.png
+    ├── mobile-dashboard.jpeg
+    └── mobile-forecast.jpeg
 ```
 
-## Run locally
+## Run Locally
 
-1. Download or clone the project folder.
-2. Open `index.html` in a modern web browser.
-3. Optionally, use the VS Code Live Server extension to serve the folder locally.
+1. Clone or download this repository.
+2. Open the WeatherNow folder in Visual Studio Code.
+3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+4. Interact with the dashboard and test the temperature toggle and city search.
 
-The project has no package installation or build step.
+No package installation or build step is required.
 
 ## Screenshots
 
@@ -60,19 +106,25 @@ The project has no package installation or build step.
 
 ![WeatherNow Mobile Forecast](screenshots/mobile-forecast.jpeg)
 
+## What I Learned
 
-## What I learned
+- Working with JavaScript objects and arrays.
+- Selecting and updating HTML elements through the DOM.
+- Dynamically generating HTML elements using JavaScript.
+- Writing reusable functions for rendering and data conversion.
+- Handling form submissions and input validation.
+- Implementing Celsius/Fahrenheit conversion.
+- Maintaining responsive layouts while adding JavaScript functionality.
 
-- Structuring a page with semantic HTML and accessible form labels.
-- Building responsive layouts with Flexbox, CSS variables, and media queries.
-- Keeping sample data clearly separate from future interactive behavior.
+## Future Improvements
 
-## Future improvements
+- Integrate a weather API for real-time weather information.
+- Add loading indicators and API error handling.
+- Implement actual city-based weather searches.
+- Explore geolocation-based weather information.
 
-- Connect a weather API in a later project week, with loading and error states.
-- Add optional geolocation-based city selection.
-- Add a Celsius/Fahrenheit unit toggle.
+## Internship Attribution
 
-## Internship attribution
+Developed as part of the SkillMe Full Stack Engineer Internship – Week 1 and Week 2.
 
-Created for the SkillMe Full Stack Engineer Internship, Week 1. This is a learning project and has not been published or submitted automatically.
+This project currently uses illustrative sample weather data and does not provide live weather forecasts.
