@@ -46,6 +46,7 @@ No frameworks, third-party UI libraries, or weather APIs are used.
 - Displays a validation message when the search field is empty.
 - Updates the displayed city name and provides sample-data feedback.
 - Does not fetch actual weather information.
+- Keeps the original sample weather values unchanged; only the displayed city name changes after searching.
 
 ### Responsive Design
 - Responsive layout for desktop, tablet, and mobile screens.
